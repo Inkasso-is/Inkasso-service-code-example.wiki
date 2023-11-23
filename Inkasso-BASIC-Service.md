@@ -1,5 +1,4 @@
-# Inkasso BASIC Service
-Code example for inkasso demo,
+## Code example for inkasso demo,
 
 
 ## Description
