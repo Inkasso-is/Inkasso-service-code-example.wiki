@@ -7,7 +7,7 @@ A collection of services that Inkasso provides to claimants that have requiremen
 |  Instance | URL  |  
 |---|---|
 |  Live | [https://secure.inkasso.is/SOAP/IOBS/IcelandicOnlineBankingClaimsSoap.svc](https://secure.inkasso.is/SOAP/InkassoBasicService/InkassoBasicService.svc)  |   
-|  DEMO | [https://demo-inkasso.azurewebsites.net/SOAP/IOBS/IcelandicOnlineBankingClaimsSoap.svc](https://demo.inkasso.is/SOAP/InkassoBasicService/InkassoBasicService.svc)https://demo.inkasso.is/SOAP/InkassoBasicService/InkassoBasicService.svc   |  
+|  DEMO | [https://demo-inkasso.azurewebsites.net/SOAP/IOBS/IcelandicOnlineBankingClaimsSoap.svc](https://demo.inkasso.is/SOAP/InkassoBasicService/InkassoBasicService.svc)   |  
 
 For demo service the username for the service is servicetest and password is znvwYV5
 ClaimantId to be used is 1021021020
