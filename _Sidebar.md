@@ -1,1 +1,1 @@
-* [https://demo-inkasso.azurewebsites.net/Account/LogOn](https://demo-inkasso.azurewebsites.net/Account/LogOn)
+* [Inkasso demo system](https://demo-inkasso.azurewebsites.net/Account/LogOn)
