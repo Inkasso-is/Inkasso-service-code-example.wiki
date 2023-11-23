@@ -1,48 +1,6 @@
 # Inkasso IOBS Service
 Code example for inkasso demo,
 
-## Table of Contents
-# Inkasso IOBS Service
-- [Description](#description)
-- [AddFinalPayment](#addfinalpayment)
-- [AddPayment](#addpayment)
-- [GetAddPaymentResult](#getaddpaymentresult)
-- [GetFinalPayments](#getfinalpayments)
-- [GetPostponeDate](#getpostponedate)
-- [QueryPaymentPlans](#querypaymentplans)
-- [SetPostponementDate](#setpostponementdate)
-- [QueryPostponeDate](#querypostponedate)
-- [StopCollection](#stopcollection)
-- [StartCollection](#startcollection)
-- [ReturnClaim](#returnclaim)
-- [GetReturnClaimResult](#getreturnclaimresult)
-- [AddCommentToClaim](#addcommenttoclaim)
-- [AddCommentToClient](#addcommenttoclient)
-- [GetClaimHistory](#getclaimhistory)
-- [SendClaimDocument](#sendclaimdocument)
-- [Complex objects](#complex-objects)
-- [BankClaimKey](#bankclaimkey)
-- [PaymentPlanRequestResult](#paymentplanrequestresult)
-- [FinalPaymentRecord](#finalpaymentrecord)
-- [PaymentPlanWS](#paymentplanws)
-- [InstallmentWS](#installmentws)
-- [PlanClaimWS](#planclaimws)
-- [PaymentWS](#paymentws)
-- [InkassoServicePaymentSuccess](#inkassoservicepaymentsuccess)
-- [InkassoServicePaymentError](#inkassoservicepaymenterror)
-- [PaymentAmountData](#paymentamountdata)
-- [InkassoServiceReturnClaimResult](#inkassoservicereturnclaimresult)
-- [InkassoServiceClaimError](#inkassoserviceclaimerror)
-- [Enums](#enums)
-- [PaymentPlanItemStatus](#paymentplanitemstatus)
-- [ClaimStatus](#claimstatus)
-- [OperationStatus](#operationstatus)
-- [InkassoServiceErrorCode](#inkassoserviceerrorcode)
-- [URL redirect service](#url-redirect-service)
-  - [Service Instances](#service-instances)
-- [Redirect to client](#redirect-to-client)
-- [Redirect to claim](#redirect-to-claim)
-
 ## Description
 
 A collection of services that Inkasso provides to claimants that have requirements that go beyond the IOBS service.
