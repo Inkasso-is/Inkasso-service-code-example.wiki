@@ -9,28 +9,11 @@ A collection of services that Inkasso provides to claimants that have requiremen
 |  Live | [https://secure.inkasso.is/SOAP/IOBS/IcelandicOnlineBankingClaimsSoap.svc](https://secure.inkasso.is/SOAP/InkassoBasicService/InkassoBasicService.svc)  |   
 |  DEMO | [https://demo-inkasso.azurewebsites.net/SOAP/IOBS/IcelandicOnlineBankingClaimsSoap.svc](https://demo.inkasso.is/SOAP/InkassoBasicService/InkassoBasicService.svc)   |  
 
-For demo service the username for the service is servicetest and password is znvwYV5
-ClaimantId to be used is 1021021020
+For demo service, the username/password is 
+* test.inkasso 
+* $ILove2Code
 
-Supported payor ids are any legal kennitala and the following dummy ids:  
-•	Individual 
-- 2902880029
-- 3112551189
-- 0606972218
-- 0505233309
-- 0101059940 
-    - Payor is under 18 years of age.
-    - System will collect parent 3112551189 
-
-•	Company 
-- 4101104580
-- 4505145510
-- 5612056630
-- 6412877769
-- 7108558899 
- 
-Primary collection identifier:  	1102-XXX 
-Secondary collection identifier:  1102-MIX 
+Demo users and companies can be found [here](https://github.com/Inkasso-is/Inkasso-service-code-example/wiki/Companies,-Users-and-connections-for-demo)
 
 ## AddFinalPayment
 
