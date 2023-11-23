@@ -25,7 +25,7 @@
 
 ## Test bank connection
 
-|  Bank id   |  Name | Identifir
+|  Bank id   |  Name | Identifier
 |---             |------|----|
 | 0900          | Mockup bank | 0TE | Primary |
 | 0900          | Mockup bank | 1RR | Primary |
