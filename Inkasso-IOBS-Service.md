@@ -1,6 +1,6 @@
-# Inkasso IOBS Service
-Code example for inkasso demo,
+## Code example for inkasso demo,
 
+- [Unit test for IOBS](https://github.com/Inkasso-is/Inkasso-service-code-example/blob/Update/InkassoServiceTest/InkassoIOBSService.cs)
 ## Description
 
 A collection of services that Inkasso provides to claimants that have requirements that go beyond the IOBS service.
